@@ -1,0 +1,11 @@
+export enum SymbolTypes {
+	ALL = 'All',
+	BTC_USDT = 'BTC/USDT',
+	ONE_INCH_USDT = '1INCH/USDT',
+	AAVE_USDT = 'AAVE/USDT',
+	ADA_USDT = 'ADA/USDT',
+	AION_USDT = 'AION/USDT',
+	AKRO_USDT = 'AKRO/USDT',
+	ALGO_USDT = 'ALGO/USDT',
+	ANT_USDT = 'ANT/USDT',
+}
